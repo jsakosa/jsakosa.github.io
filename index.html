@@ -347,6 +347,9 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 .courses { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; }
 .courses li { display: flex; justify-content: space-between; gap: 12px; padding: 7px 0; border-bottom: 1px solid var(--line); font-size: 0.9rem; }
 .courses li:last-child { border-bottom: none; }
+.courses a { font-weight: 600; }
+.tlink { display: inline-block; margin: 2px 0 10px; font-weight: 600; font-size: 0.9rem; color: var(--c, var(--teal)); }
+.tlink:hover { text-decoration: underline; }
 .courses li span:last-child { color: var(--muted); font-size: 0.8rem; white-space: nowrap; text-align: right; }
 .recog h3 { font-size: 0.95rem; }
 
@@ -768,7 +771,7 @@ body {
       <article class="card tcard c-coral"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg></span><h3>Building training that scales</h3><p>Won a Digital Learning Sprint Grant (2025) to rebuild Foundations of Statistics as a hybrid course. Built its video library with Notre Dame Learning so any instructor can reuse it, and presented the design in two talks at Teach@ND Day 2026.</p><span class="maps">→ Onboarding &amp; enablement</span></article>
       <article class="card tcard c-amber"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span><h3>Improving from feedback data</h3><p>I read course evaluations alongside student work, find what isn't working, redesign it, and check whether the change helped.</p><span class="maps">→ Data-driven iteration</span></article>
       <article class="card tcard c-violet"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.5 3.4-5.5 6.5-5.5s5.7 2 6.5 5.5"/><circle cx="17" cy="9" r="2.5"/><path d="M16.5 14.5c2.6.2 4.3 2 5 5"/></svg></span><h3>Leading and developing people</h3><p>Mentored 50+ analytics project teams, recruit and onboard the undergraduate TA team, coached a Ph.D. student taking over my R course, and served as a peer evaluator of teaching in 2022 and 2025.</p><span class="maps">→ Team leadership &amp; mentoring</span></article>
-      <article class="card tcard c-blue"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5"/><path d="M16 7l5 5-5 5"/><path d="M13.5 5l-3 14"/></svg></span><h3>Reproducible, real-world projects</h3><p>Created Data Wrangling with R, where students clean and validate messy data and deliver team projects as reproducible R Markdown reports. Developed a healthcare analytics case with Claro Health.</p><span class="maps">→ Analytics delivery</span></article>
+      <article class="card tcard c-blue"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5"/><path d="M16 7l5 5-5 5"/><path d="M13.5 5l-3 14"/></svg></span><h3>Reproducible, real-world projects</h3><p>Created Data Wrangling with R, where students clean and validate messy data and deliver team projects as reproducible R Markdown reports. Developed a healthcare analytics case with Claro Health.</p><a class="tlink" href="https://jsakosa.github.io/data-wrangling-r/">View the course materials &rarr;</a><span class="maps">→ Analytics delivery</span></article>
       <article class="card tcard c-green"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8.5 12.5l2.5 2.5 4.5-5"/></svg></span><h3>Using AI with judgment</h3><p>Students may use AI as a disclosed aid, never as a replacement for thinking. I'm building activities where they inspect AI-generated R code with planted errors, fix it, and explain why their version is better.</p><span class="maps">→ AI-assisted workflows</span></article>
     </div>
 
@@ -783,7 +786,7 @@ body {
           <h3>Courses taught</h3>
           <ul class="courses">
             <li><span>Foundations of Statistics</span><span>Undergrad · 2019–now</span></li>
-            <li><span>Data Wrangling with R (created)</span><span>Undergrad · 2023–25</span></li>
+            <li><span><a href="https://jsakosa.github.io/data-wrangling-r/">Data Wrangling with R</a> (created)</span><span>Undergrad · 2023–25</span></li>
             <li><span>Simulation &amp; Optimization</span><span>Undergrad · 2023–24</span></li>
             <li><span>Healthcare Analytics</span><span>Graduate · 2020–21</span></li>
             <li><span>Introduction to Statistical Analysis</span><span>M.S. · 2022–23</span></li>
