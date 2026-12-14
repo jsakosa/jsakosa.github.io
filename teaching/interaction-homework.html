@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Interaction Terms in Multiple Regression: Homework Problem</title>
+<meta name="description" content="A homework problem on interaction terms in multiple regression: delivery time, distance and courier type (bike or car) for a campus food-delivery app.">
+<style>
+:root{color-scheme:light}
+body{margin:0;background:#fff;color:#212121;font:17px/1.6 Roboto,system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 20px 48px}
+h1{margin:0 0 4px;font-size:clamp(24px,3vw,30px);line-height:1.2;color:#0a233f}
+.sub{margin:0 0 22px;color:#6e7681}
+p,li{max-width:78ch}
+ul{padding-left:1.4em}
+.mathvar{font-family:"Times New Roman",Times,serif;font-style:italic;font-size:1.08em}
+.mathvar sub{font-style:normal;font-size:.72em}
+.hat{font-family:"Times New Roman",Times,serif;font-style:italic;font-size:1.08em}
+
+/* tables: a top rule, a rule under the header, and a bottom rule */
+table.wa{border-collapse:collapse;margin:6px 0 4px;font-variant-numeric:tabular-nums}
+table.wa th,table.wa td{padding:6px 14px;text-align:center}
+table.wa td.l,table.wa th.l{text-align:left}
+table.wa.rules thead th{border-top:2px solid #0a233f;border-bottom:1px solid #0a233f;color:#0a233f}
+table.wa.rules tbody tr:last-child td{border-bottom:2px solid #0a233f}
+table.wa.defs td{padding:4px 14px 4px 0}
+.cap{font-weight:700;margin:22px 0 6px}
+.tblwrap{overflow-x:auto}
+
+/* Part labels (a), (b), ... sit on the first line of each part */
+.qpart{margin:0 0 1.4em 0}
+.qfirst{padding-left:2.5em;text-indent:-2.5em}
+.qfirst *{text-indent:0}
+.qnum{display:inline-block;width:2.5em;text-indent:0;font-weight:700}
+.pts{color:#6e7681;font-size:.9em;white-space:nowrap}
+
+/* one color per variable, used everywhere the variable appears */
+.v1{color:red}        /* x1 distance */
+.v2{color:darkorange} /* x2 car */
+
+footer{margin-top:36px;padding-top:14px;border-top:1px solid #d6dce4;color:#6e7681;font-size:14px}
+@media print{body{font-size:12pt}main{padding:0}footer{display:none}.qpart{break-inside:avoid}}
+</style>
+</head>
+<body>
+<main>
+<h1>Interaction Terms in Multiple Regression</h1>
+<p class="sub">Homework problem</p>
+
+<p><b>QuickBite</b>, a campus food-delivery app, uses two kinds of couriers: bikes and cars. For <b>30</b> recent orders, it recorded the <b>delivery time</b> (in minutes), the distance from the restaurant to the customer, and the type of courier. The model uses:</p>
+<ul>
+<li><span class="v1">distance</span> (in miles);</li>
+<li>courier type (a categorical variable: <b>bike</b> or <b><span class="v2">car</span></b>).</li>
+</ul>
+
+<p>The following regression model was created:</p>
+<table class="wa defs">
+<tr><td><span class="mathvar v1">x<sub>1</sub></span></td><td class="l"><span class="v1">Distance</span> (miles)</td></tr>
+<tr><td><span class="mathvar v2">x<sub>2</sub></span></td><td class="l"><span class="v2">Car</span> (0 = bike; 1 = car)</td></tr>
+<tr><td><span class="mathvar">x<sub>3</sub></span></td><td class="l">Interaction: <span class="v1">Distance</span> × <span class="v2">Car</span></td></tr>
+</table>
+
+<div class="cap">Parameter Estimates (<i>n</i> = 30 orders)</div>
+<div class="tblwrap">
+<table class="wa rules">
+<thead><tr><th class="l">Variable</th><th>Beta</th><th>Std. Error</th><th><i>t</i></th><th>Sig.</th></tr></thead>
+<tbody>
+<tr><td class="l">(Intercept)</td><td>7.7030</td><td>1.5150</td><td>5.085</td><td>&lt; 0.0001</td></tr>
+<tr><td class="l"><span class="v1"><span class="mathvar">x<sub>1</sub></span> Distance</span></td><td>5.8712</td><td>0.5219</td><td>11.249</td><td>&lt; 0.0001</td></tr>
+<tr><td class="l"><span class="v2"><span class="mathvar">x<sub>2</sub></span> Car</span></td><td>8.0664</td><td>2.0708</td><td>3.895</td><td>0.0006</td></tr>
+<tr><td class="l"><span class="mathvar">x<sub>3</sub></span> <span class="v1">Distance</span> × <span class="v2">Car</span></td><td>−3.5136</td><td>0.7340</td><td>−4.787</td><td>0.0001</td></tr>
+</tbody>
+</table>
+</div>
+<br>
+
+<div class="qpart">
+<div class="qfirst"><span class="qnum">(a)</span>Write the <b>fitted</b> regression equation. <span class="pts">(2 points)</span></div>
+</div>
+
+<div class="qpart">
+<div class="qfirst"><span class="qnum">(b)</span>Write the <b>fitted</b> prediction formula for <b>bike</b> deliveries and for <b><span class="v2">car</span></b> deliveries. Reduce each formula to its simplest form. <span class="pts">(4 points)</span></div>
+</div>
+
+<div class="qpart">
+<div class="qfirst"><span class="qnum">(c)</span>Interpret the coefficient of the interaction <span class="mathvar">x<sub>3</sub></span> (<span class="v1">Distance</span> × <span class="v2">Car</span>), −3.5136, in context. <span class="pts">(3 points)</span></div>
+</div>
+
+<div class="qpart">
+<div class="qfirst"><span class="qnum">(d)</span>At α = 0.05, does the effect of <span class="v1">distance</span> on delivery time differ between bikes and cars? State the hypotheses, the <i>p</i>-value, and your conclusion in context. <span class="pts">(4 points)</span></div>
+</div>
+
+<div class="qpart">
+<div class="qfirst"><span class="qnum">(e)</span>One order is <b><span class="v1">1 mile</span></b> away and another is <b><span class="v1">4 miles</span></b> away. Predict the delivery time for each order with each courier type. Which courier should QuickBite assign to each order? <span class="pts">(4 points)</span></div>
+</div>
+
+<div class="qpart">
+<div class="qfirst"><span class="qnum">(f)</span>A manager reads the coefficient of <span class="mathvar v1">x<sub>1</sub></span> (<span class="v1">Distance</span>), 5.8712, and says: “Every extra mile adds about 5.9 minutes to a delivery.” Is the manager right? Explain. <span class="pts">(3 points)</span></div>
+</div>
+
+<footer>Created by Josephine Sarpong Akosa. Simulated data for teaching.</footer>
+</main>
+</body>
+</html>
