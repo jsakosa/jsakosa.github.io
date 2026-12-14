@@ -579,6 +579,46 @@ body {
     repeating-radial-gradient(ellipse 110% 90% at 8% 92%, transparent 0 46px, rgba(181, 96, 62, 0.08) 46px 47px);
   background-attachment: fixed;
 }
+
+/* ---------- Teaching resources links (added) ---------- */
+.links .nav-res { color: var(--teal); box-shadow: inset 0 0 0 1.5px var(--teal); margin-left: 6px; }
+.links .nav-res:hover { background: var(--teal-soft); color: var(--teal); }
+.links a { white-space: nowrap; }
+@media (max-width: 1080px) and (min-width: 861px) { .links { gap: 0; } .links a { padding: 8px 8px; font-size: 0.88rem; } .logo { font-size: 0.98rem; } }
+@media (max-width: 860px) { .links .nav-res { margin: 6px 0 0; text-align: center; } }
+.rhead { margin-top: clamp(32px, 4vw, 44px); font-size: 1.15rem; }
+.rhead + .rgrid { margin-top: 14px; }
+.rgrid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-top: 18px; }
+@media (max-width: 760px) { .rgrid { grid-template-columns: 1fr; } }
+.rcard { display: grid; grid-template-columns: 48px minmax(0, 1fr) auto; gap: 16px; align-items: center; padding: 20px 22px; color: var(--ink); text-decoration: none; box-shadow: none; border-left: 4px solid var(--c); transition: transform .25s ease, box-shadow .25s ease; }
+.rcard:hover { transform: translateY(-3px); box-shadow: 0 14px 30px -18px rgba(60, 45, 30, .35); }
+.rcard .ico { width: 48px; height: 48px; border-radius: 12px; display: grid; place-items: center; background: var(--c-soft); color: var(--c); }
+.rcard .ico svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.rtext { display: grid; gap: 3px; }
+.rkick { font-size: 0.72rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--c); }
+.rtext b { font-size: 1.08rem; line-height: 1.25; }
+.rtext > span:last-child { color: var(--muted); font-size: 0.9rem; line-height: 1.45; }
+.rgo { font-weight: 700; font-size: 0.9rem; color: var(--c, var(--teal)); white-space: nowrap; }
+@media (max-width: 520px) { .rcard { grid-template-columns: 44px minmax(0, 1fr); } .rcard .rgo { grid-column: 2; } }
+.rall { margin-top: 14px; text-align: right; font-weight: 600; font-size: 0.92rem; }
+.mtag { display: inline-block; margin-left: 8px; padding: 1px 9px; border-radius: 999px; background: var(--teal-soft); font-size: 0.74rem; font-weight: 700; text-decoration: none; vertical-align: 1px; }
+.mtag:hover { background: var(--teal); color: #fff; }
+.appfeat { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 32px; align-items: center; margin-top: 20px; padding: clamp(22px, 4vw, 34px); color: var(--ink); text-decoration: none; background: linear-gradient(135deg, var(--teal-soft), var(--surface) 60%); --c: var(--teal); transition: transform .25s ease, box-shadow .25s ease; }
+.appfeat:hover { transform: translateY(-3px); box-shadow: 0 16px 32px -18px rgba(60, 45, 30, .3); }
+@media (max-width: 820px) { .appfeat { grid-template-columns: 1fr; } }
+.appfeat h3 { font-size: clamp(1.3rem, 1.1rem + 0.9vw, 1.7rem); margin-top: 12px; }
+.appfeat p { margin-top: 10px; color: #4a4238; }
+.appfeat .data { font-family: var(--mono); font-size: 0.78rem; color: var(--ink); }
+.appfeat .rgo { display: inline-block; margin-top: 14px; }
+.appviz { width: 100%; max-width: 360px; justify-self: center; background: var(--surface); border-radius: 12px; padding: 8px; }
+.appviz .ax { stroke: var(--line); stroke-width: 1.5; }
+.appviz .mean { stroke: var(--muted); stroke-width: 1.5; stroke-dasharray: 4 4; }
+.appviz .fit { stroke: var(--teal); stroke-width: 2.4; }
+.appviz .ssr { stroke: var(--teal); stroke-width: 4; opacity: .55; }
+.appviz .sse { stroke: var(--coral); stroke-width: 4; opacity: .8; }
+.appviz circle { fill: var(--ink); }
+.appviz .ssr, .appviz .sse { stroke-linecap: butt; }
+.appviz .lab { font: 700 13px var(--font); fill: var(--muted); }
 </style>
 </head>
 <body>
@@ -597,6 +637,7 @@ body {
       <li><a href="#projects">Projects</a></li>
       <li><a href="#skills">Skills</a></li>
       <li><a href="#publications">Publications</a></li>
+      <li><a class="nav-res" href="teaching/">Resources<span aria-hidden="true"> &#8599;</span></a></li>
       <li><a class="nav-cta" href="#contact">Contact</a></li>
     </ul>
   </nav>
@@ -771,9 +812,24 @@ body {
       <article class="card tcard c-coral"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg></span><h3>Building training that scales</h3><p>Won a Digital Learning Sprint Grant (2025) to rebuild Foundations of Statistics as a hybrid course. Built its video library with Notre Dame Learning so any instructor can reuse it, and presented the design in two talks at Teach@ND Day 2026.</p><span class="maps">→ Onboarding &amp; enablement</span></article>
       <article class="card tcard c-amber"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span><h3>Improving from feedback data</h3><p>I read course evaluations alongside student work, find what isn't working, redesign it, and check whether the change helped.</p><span class="maps">→ Data-driven iteration</span></article>
       <article class="card tcard c-violet"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.5 3.4-5.5 6.5-5.5s5.7 2 6.5 5.5"/><circle cx="17" cy="9" r="2.5"/><path d="M16.5 14.5c2.6.2 4.3 2 5 5"/></svg></span><h3>Leading and developing people</h3><p>Mentored 50+ analytics project teams, recruit and onboard the undergraduate TA team, coached a Ph.D. student taking over my R course, and served as a peer evaluator of teaching in 2022 and 2025.</p><span class="maps">→ Team leadership &amp; mentoring</span></article>
-      <article class="card tcard c-blue"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5"/><path d="M16 7l5 5-5 5"/><path d="M13.5 5l-3 14"/></svg></span><h3>Reproducible, real-world projects</h3><p>Created Data Wrangling with R, where students clean and validate messy data and deliver team projects as reproducible R Markdown reports. Developed a healthcare analytics case with Claro Health.</p><a class="tlink" href="https://jsakosa.github.io/data-wrangling-r/">View the course materials &rarr;</a><span class="maps">→ Analytics delivery</span></article>
+      <article class="card tcard c-blue"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5"/><path d="M16 7l5 5-5 5"/><path d="M13.5 5l-3 14"/></svg></span><h3>Reproducible, real-world projects</h3><p>Created Data Wrangling with R, where students clean and validate messy data and deliver team projects as reproducible R Markdown reports. Developed a healthcare analytics case with Claro Health.</p><span class="maps">→ Analytics delivery</span></article>
       <article class="card tcard c-green"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8.5 12.5l2.5 2.5 4.5-5"/></svg></span><h3>Using AI with judgment</h3><p>Students may use AI as a disclosed aid, never as a replacement for thinking. I'm building activities where they inspect AI-generated R code with planted errors, fix it, and explain why their version is better.</p><span class="maps">→ AI-assisted workflows</span></article>
     </div>
+
+    <h3 class="rhead">Open teaching resources</h3>
+    <div class="rgrid">
+      <a class="card rcard c-teal" href="data-wrangling-r/">
+        <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5z"/><path d="M20 5.5A1.5 1.5 0 0 0 18.5 4H13v16h5.5a1.5 1.5 0 0 0 1.5-1.5z"/></svg></span>
+        <span class="rtext"><span class="rkick">Full course · R</span><b>Course materials</b><span>Full lessons from Data Wrangling with R: 12 lessons in R and R Markdown, free to browse.</span></span>
+        <span class="rgo">Explore &rarr;</span>
+      </a>
+      <a class="card rcard c-coral" href="stats-apps/">
+        <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V4"/><path d="M4 20h16"/><circle cx="9" cy="14" r="1.6"/><circle cx="13" cy="10" r="1.6"/><circle cx="17.5" cy="7" r="1.6"/><path d="M7 16.5L19 6"/></svg></span>
+        <span class="rtext"><span class="rkick">5 free apps</span><b>Interactive statistics apps</b><span>Five free browser apps on confidence intervals, regression, t tests and ANOVA. No sign-in needed.</span></span>
+        <span class="rgo">Explore &rarr;</span>
+      </a>
+    </div>
+    <p class="rall"><a href="teaching/">See all teaching resources &rarr;</a></p>
 
     <div class="trow">
 
@@ -786,7 +842,7 @@ body {
           <h3>Courses taught</h3>
           <ul class="courses">
             <li><span>Foundations of Statistics</span><span>Undergrad · 2019–now</span></li>
-            <li><span><a href="https://jsakosa.github.io/data-wrangling-r/">Data Wrangling with R</a> </span><span>Undergrad · 2023–25</span></li>
+            <li><span>Data Wrangling with R <a class="mtag" href="data-wrangling-r/">Materials &rarr;</a></span><span>Undergrad · 2023–25</span></li>
             <li><span>Simulation &amp; Optimization</span><span>Undergrad · 2023–24</span></li>
             <li><span>Healthcare Analytics</span><span>Graduate · 2020–21</span></li>
             <li><span>Introduction to Statistical Analysis</span><span>Graduate · 2022–23</span></li>
@@ -852,6 +908,24 @@ body {
         <div class="body"><span class="tag">Behavioral science</span><h3>Virtual reality and consumer response</h3><p>Analysis of self-reported and psychophysiological measures in a study of VR images in hotel marketing.</p><p class="data">J. Hospitality &amp; Tourism Mgmt · 2022</p></div>
       </article>
     </div>
+
+    <a class="card appfeat" href="stats-apps/">
+      <div>
+        <span class="tag" style="background:var(--teal-soft);color:var(--teal)">Teaching tools · Open access</span>
+        <h3>Interactive statistics apps</h3>
+        <p>Browser apps that let anyone see a model work: move the data and watch regression split total variation into explained and unexplained parts, or watch confidence intervals capture (or miss) the true mean. Each app explains itself, so it works without a lecture.</p>
+        <p class="data">5 apps · HTML, CSS, JavaScript · No install, no sign-in</p>
+        <span class="rgo">Try the apps &rarr;</span>
+      </div>
+      <svg class="appviz" viewBox="0 0 240 150" aria-hidden="true">
+        <line x1="24" y1="128" x2="228" y2="128" class="ax"/><line x1="24" y1="128" x2="24" y2="12" class="ax"/>
+        <line x1="24" y1="74" x2="228" y2="74" class="mean"/>
+        <line x1="30" y1="112" x2="222" y2="34" class="fit"/>
+        <line x1="55" y1="74" x2="55" y2="100.6" class="ssr"/><line x1="61" y1="100.6" x2="61" y2="108" class="sse"/><line x1="101" y1="74" x2="101" y2="81.9" class="ssr"/><line x1="107" y1="81.9" x2="107" y2="64" class="sse"/><line x1="147" y1="74" x2="147" y2="63.2" class="ssr"/><line x1="153" y1="63.2" x2="153" y2="70" class="sse"/><line x1="193" y1="74" x2="193" y2="44.6" class="ssr"/><line x1="199" y1="44.6" x2="199" y2="30" class="sse"/>
+        <circle cx="58" cy="108" r="5"/><circle cx="104" cy="64" r="5"/><circle cx="150" cy="70" r="5"/><circle cx="196" cy="30" r="5"/>
+        <text x="200" y="88" class="lab">ȳ</text>
+      </svg>
+    </a>
     <p class="note">Card graphics are sketches drawn from simulated data to show the type of analysis. They are not study results.</p>
   </div>
 </section>
