@@ -619,6 +619,13 @@ body {
 .appviz circle { fill: var(--ink); }
 .appviz .ssr, .appviz .sse { stroke-linecap: butt; }
 .appviz .lab { font: 700 13px var(--font); fill: var(--muted); }
+
+/* ---------- Paper links (added) ---------- */
+.plink { display: inline-block; margin-top: 10px; font-weight: 700; font-size: 0.9rem; color: var(--c, var(--teal)); text-decoration: none; }
+.plate .plink { margin-top: auto; padding-top: 4px; }
+.plink:hover { text-decoration: underline; }
+.pubs a.ptitle { color: var(--ink); text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; text-decoration-thickness: 1.5px; }
+.pubs a.ptitle:hover { color: var(--teal); text-decoration-color: currentColor; }
 </style>
 </head>
 <body>
@@ -870,6 +877,7 @@ body {
         <h3>Predictive accuracy is a misleading measure for highly imbalanced data</h3>
         <p>When only a sliver of cases are positive, a model can look excellent by never predicting a positive at all. This paper showed why and compared measures that hold up better: sensitivity, specificity, F-measure, G-mean, and AUC. It grew out of a real modeling problem at Nationwide.</p>
         <p style="margin-top:14px;font-size:.9rem;color:var(--muted)">SAS Global Forum 2017</p>
+        <a class="plink" style="--c:var(--coral)" href="https://support.sas.com/resources/papers/proceedings17/0942-2017.pdf" target="_blank" rel="noopener">Read the paper <span aria-hidden="true">&#8599;</span></a>
       </div>
       <div class="cm">
         <span class="small">Example: 1,000 cases, 1% positive</span>
@@ -897,7 +905,7 @@ body {
       </article>
       <article class="card plate c-violet">
         <div class="viz"><svg data-viz="roc" viewBox="0 0 240 110" aria-hidden="true"></svg></div>
-        <div class="body"><span class="tag">Oncology</span><h3>Data mining for breast cancer diagnosis</h3><p>Compared classification models for identifying malignant tumors, with attention to class imbalance.</p><p class="data">SAS Global Forum 2016 · Wisconsin data</p></div>
+        <div class="body"><span class="tag">Oncology</span><h3>Data mining for breast cancer diagnosis</h3><p>Compared classification models for identifying malignant tumors, with attention to class imbalance.</p><p class="data">SAS Global Forum 2016 · Wisconsin data</p><a class="plink" href="https://business.okstate.edu/site-files/archive/docs/analytics/9420-2016.pdf" target="_blank" rel="noopener">Read the paper <span aria-hidden="true">&#8599;</span></a></div>
       </article>
       <article class="card plate c-green">
         <div class="viz"><svg data-viz="logit" viewBox="0 0 240 110" aria-hidden="true"></svg></div>
@@ -905,7 +913,7 @@ body {
       </article>
       <article class="card plate c-amber">
         <div class="viz"><svg data-viz="strip" viewBox="0 0 240 110" aria-hidden="true"></svg></div>
-        <div class="body"><span class="tag">Behavioral science</span><h3>Virtual reality and consumer response</h3><p>Analysis of self-reported and psychophysiological measures in a study of VR images in hotel marketing.</p><p class="data">J. Hospitality &amp; Tourism Mgmt · 2022</p></div>
+        <div class="body"><span class="tag">Behavioral science</span><h3>Virtual reality and consumer response</h3><p>Analysis of self-reported and psychophysiological measures in a study of VR images in hotel marketing.</p><p class="data">J. Hospitality &amp; Tourism Mgmt · 2022</p><a class="plink" href="https://www.sciencedirect.com/science/article/abs/pii/S1447677022001759?via%3Dihub" target="_blank" rel="noopener">Read the article <span aria-hidden="true">&#8599;</span></a></div>
       </article>
     </div>
 
@@ -959,10 +967,10 @@ body {
       <div class="card">
         <h3>Selected publications</h3>
         <ul class="pubs">
-          <li><b>Akosa, J. S.</b> (2017). Predictive Accuracy: A Misleading Performance Measure for Highly Imbalanced Data.<span class="venue">Proceedings of the SAS Global Forum 2017</span><span class="cites">400+ citations</span></li>
-          <li><b>Akosa, J. S.</b>, &amp; Osei, M. J. (2025). A Threshold Analysis of the Effect of House Prices on U.S. Local Labor Markets.<span class="venue">Economic Development Quarterly, 39(2), 93–98</span></li>
-          <li>Slevitch, L., Chandrasekera, T., Mejia-Puig, L., Korneva, K., &amp; <b>Akosa, J. S.</b> (2022). Virtual Reality images' impact on cognition and affect in hotel promotion settings.<span class="venue">Journal of Hospitality and Tourism Management, 53, 176–187</span></li>
-          <li><b>Akosa, J. S.</b>, &amp; Kelly, S. (2016). Applications of Data Mining Techniques in Improving Breast Cancer Diagnosis.<span class="venue">Proceedings of the SAS Global Forum 2016</span></li>
+          <li><b>Akosa, J. S.</b> (2017). <a class="ptitle" href="https://support.sas.com/resources/papers/proceedings17/0942-2017.pdf" target="_blank" rel="noopener">Predictive Accuracy: A Misleading Performance Measure for Highly Imbalanced Data<span aria-hidden="true"> &#8599;</span></a>.<span class="venue">Proceedings of the SAS Global Forum 2017</span><span class="cites">400+ citations</span></li>
+          <li><b>Akosa, J. S.</b>, &amp; Osei, M. J. (2025). <a class="ptitle" href="https://journals.sagepub.com/doi/10.1177/08912424241309843" target="_blank" rel="noopener">A Threshold Analysis of the Effect of House Prices on U.S. Local Labor Markets<span aria-hidden="true"> &#8599;</span></a>.<span class="venue">Economic Development Quarterly, 39(2), 93–98</span></li>
+          <li>Slevitch, L., Chandrasekera, T., Mejia-Puig, L., Korneva, K., &amp; <b>Akosa, J. S.</b> (2022). <a class="ptitle" href="https://www.sciencedirect.com/science/article/abs/pii/S1447677022001759?via%3Dihub" target="_blank" rel="noopener">Virtual Reality images' impact on cognition and affect in hotel promotion settings<span aria-hidden="true"> &#8599;</span></a>.<span class="venue">Journal of Hospitality and Tourism Management, 53, 176–187</span></li>
+          <li><b>Akosa, J. S.</b>, &amp; Kelly, S. (2016). <a class="ptitle" href="https://business.okstate.edu/site-files/archive/docs/analytics/9420-2016.pdf" target="_blank" rel="noopener">Applications of Data Mining Techniques in Improving Breast Cancer Diagnosis<span aria-hidden="true"> &#8599;</span></a>.<span class="venue">Proceedings of the SAS Global Forum 2016</span></li>
         </ul>
         <p style="margin-top:18px"><a href="https://scholar.google.com/citations?user=DJkB02gAAAAJ&amp;hl=en" target="_blank" rel="noopener">Full list on Google Scholar ↗</a></p>
       </div>
