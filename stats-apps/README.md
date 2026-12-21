@@ -2,23 +2,23 @@
 
 Free, open classroom apps for introductory business statistics, by **Josephine Sarpong Akosa**. Every app runs in the browser: no R, no server, no sign-in, no data collected. Free to use, share and adapt with credit (see [LICENSE](LICENSE)).
 
-**Open the apps:** [https://data-and-stats-course-hub.github.io/ITAO-20200/stats-apps/](https://data-and-stats-course-hub.github.io/ITAO-20200/stats-apps/)
+**Open the apps:** [https://jsakosa.github.io/stats-apps/](https://jsakosa.github.io/stats-apps/)
 
-The same apps are also available on Josephine Sarpong Akosa's personal website: [https://jsakosa.github.io/](https://jsakosa.github.io/)
+The same apps are also on the ITAO 20200 course hub: [https://data-and-stats-course-hub.github.io/ITAO-20200/stats-apps/](https://data-and-stats-course-hub.github.io/ITAO-20200/stats-apps/)
 
 ## The apps
 
 | App | Topic | Open | Student activity |
 |---|---|---|---|
-| Invoice audit: confidence intervals | Estimation | [Open the app](https://data-and-stats-course-hub.github.io/ITAO-20200/stats-apps/confidence-intervals/index.html) | [Activity](https://data-and-stats-course-hub.github.io/ITAO-20200/stats-apps/confidence-intervals/activity.html) |
-| Where does the variation go? SST = SSR + SSE | Regression | [Open the app](https://data-and-stats-course-hub.github.io/ITAO-20200/stats-apps/regression-sums-of-squares/index.html) | — |
-| In-store or online? Interaction terms | Regression | [Open the app](https://data-and-stats-course-hub.github.io/ITAO-20200/stats-apps/interaction-corner-brew/index.html) | — |
-| Where does a p-value come from? | Hypothesis testing | [Open the app](https://data-and-stats-course-hub.github.io/ITAO-20200/stats-apps/p-value/index.html) | — |
-| The independent t test lab: two groups, two spreads | Hypothesis testing | [Open the app](https://data-and-stats-course-hub.github.io/ITAO-20200/stats-apps/independent-t-test/index.html) | [Activity](https://data-and-stats-course-hub.github.io/ITAO-20200/stats-apps/independent-t-test/activity.html) |
-| The one-way ANOVA lab: signal vs noise | Hypothesis testing | [Open the app](https://data-and-stats-course-hub.github.io/ITAO-20200/stats-apps/one-way-anova/index.html) | [Activity](https://data-and-stats-course-hub.github.io/ITAO-20200/stats-apps/one-way-anova/activity.html) |
-| Studentized range (q) calculator | Hypothesis testing | [Open the app](https://data-and-stats-course-hub.github.io/ITAO-20200/stats-apps/studentized-range/index.html) | — |
+| Invoice audit: confidence intervals | Estimation | [Open the app](https://jsakosa.github.io/stats-apps/confidence-intervals/index.html) | [Activity](https://jsakosa.github.io/stats-apps/confidence-intervals/activity.html) |
+| Where does the variation go? SST = SSR + SSE | Regression | [Open the app](https://jsakosa.github.io/stats-apps/regression-sums-of-squares/index.html) | — |
+| In-store or online? Interaction terms | Regression | [Open the app](https://jsakosa.github.io/stats-apps/interaction-corner-brew/index.html) | — |
+| Where does a p-value come from? | Hypothesis testing | [Open the app](https://jsakosa.github.io/stats-apps/p-value/index.html) | — |
+| The independent t test lab: two groups, two spreads | Hypothesis testing | [Open the app](https://jsakosa.github.io/stats-apps/independent-t-test/index.html) | [Activity](https://jsakosa.github.io/stats-apps/independent-t-test/activity.html) |
+| The one-way ANOVA lab: signal vs noise | Hypothesis testing | [Open the app](https://jsakosa.github.io/stats-apps/one-way-anova/index.html) | [Activity](https://jsakosa.github.io/stats-apps/one-way-anova/activity.html) |
+| Studentized range (q) calculator | Hypothesis testing | [Open the app](https://jsakosa.github.io/stats-apps/studentized-range/index.html) | — |
 
-**Instructors:** answer keys are not linked from the apps or the student activities, so students won't stumble on them. The confidence-interval answer key is at [https://data-and-stats-course-hub.github.io/ITAO-20200/stats-apps/confidence-intervals/answer-key.html](https://data-and-stats-course-hub.github.io/ITAO-20200/stats-apps/confidence-intervals/answer-key.html). The independent t test lab's answer key is at [https://data-and-stats-course-hub.github.io/ITAO-20200/stats-apps/independent-t-test/answer-key.html](https://data-and-stats-course-hub.github.io/ITAO-20200/stats-apps/independent-t-test/answer-key.html). The one-way ANOVA lab's answer key is at [https://data-and-stats-course-hub.github.io/ITAO-20200/stats-apps/one-way-anova/answer-key.html](https://data-and-stats-course-hub.github.io/ITAO-20200/stats-apps/one-way-anova/answer-key.html).
+**Instructors:** answer keys are not linked from the apps or the student activities, so students won't stumble on them. The confidence-interval answer key is at [https://jsakosa.github.io/stats-apps/confidence-intervals/answer-key.html](https://jsakosa.github.io/stats-apps/confidence-intervals/answer-key.html). The independent t test lab's answer key is at [https://jsakosa.github.io/stats-apps/independent-t-test/answer-key.html](https://jsakosa.github.io/stats-apps/independent-t-test/answer-key.html). The one-way ANOVA lab's answer key is at [https://jsakosa.github.io/stats-apps/one-way-anova/answer-key.html](https://jsakosa.github.io/stats-apps/one-way-anova/answer-key.html).
 
 ### What each app does
 
@@ -78,7 +78,7 @@ Each app lives in its own folder, and the app itself is always that folder's `in
 ## Where the files are hosted
 
 - **Course hub:** the `stats-apps` folder in the repository [data-and-stats-course-hub/ITAO-20200](https://github.com/data-and-stats-course-hub/ITAO-20200), published at [https://data-and-stats-course-hub.github.io/ITAO-20200/stats-apps/](https://data-and-stats-course-hub.github.io/ITAO-20200/stats-apps/).
-- **Personal website:** a copy on [https://jsakosa.github.io/](https://jsakosa.github.io/).
+- **Personal website:** a copy in the `stats-apps` folder of the repository [jsakosa/jsakosa.github.io](https://github.com/jsakosa/jsakosa.github.io), published at [https://jsakosa.github.io/stats-apps/](https://jsakosa.github.io/stats-apps/).
 
 When an app changes, update both copies so they stay identical.
 
@@ -99,4 +99,4 @@ Link students directly to the addresses above, or download the `stats-apps` fold
 
 ## How to cite
 
-Akosa, J. S. (2026). *Interactive Statistics Apps* [Web apps]. https://data-and-stats-course-hub.github.io/ITAO-20200/stats-apps/. Code under the MIT License; teaching text under CC BY 4.0.
+Akosa, J. S. (2026). *Interactive Statistics Apps* [Web apps]. https://jsakosa.github.io/stats-apps/. Code under the MIT License; teaching text under CC BY 4.0.
