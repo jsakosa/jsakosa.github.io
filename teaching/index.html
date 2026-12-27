@@ -630,6 +630,66 @@ body {
 .btn.go:hover { filter: brightness(1.08); background: var(--c); }
 .lic { margin-top: 18px; font-size: 0.85rem; color: var(--muted); }
 .single { max-width: 760px; grid-template-columns: 1fr; }
+
+/* ==========================================================
+   CLEAN LAYOUT (December 2026)
+   Neat rows and even spacing, with the original beige background
+   and earth-tone colors (set near the top, under ":root").
+   ========================================================== */
+.hero { border-bottom: 1px solid var(--line); }
+.hero::before, .hero::after, .progress { display: none; }
+.card, .rcard { box-shadow: none; }
+.card:hover, .plate:hover, .citem:hover, .rcard:hover, .tcard:hover { transform: none; box-shadow: none; }
+.plate:hover .viz svg, .citem:hover .ic { transform: none; }
+.btn, .btn-sm { border-radius: 8px; box-shadow: none; }
+.btn:hover { transform: none; }
+.btn-primary::after { display: none; }
+.eyebrow { display: none; }
+.head h2 { font-size: clamp(1.5rem, 1.3rem + .8vw, 1.9rem); }
+.plate .data, .awards .yr, .badge { font-family: var(--font); }
+.citem { background: none; border: 0; padding: 6px 0; border-radius: 0; }
+.sec { padding-block: clamp(44px, 5.5vw, 76px); }
+
+/* introduction */
+.hero .wrap { padding-block: clamp(44px, 6vw, 80px) clamp(36px, 4.5vw, 56px); }
+.intro { display: grid; grid-template-columns: minmax(0, 1fr) 280px; gap: clamp(32px, 6vw, 88px); align-items: center; }
+.intro h1 { margin: 0; font-size: clamp(2.1rem, 1.5rem + 2.4vw, 3.2rem); font-weight: 800; }
+.intro .titles { margin-top: 14px; font-size: clamp(1.02rem, .95rem + .4vw, 1.2rem); font-weight: 600; color: var(--teal); }
+.hero .lede { margin-top: 20px; max-width: 36rem; font-size: 1.08rem; }
+.intro img { width: 280px; height: 280px; object-fit: cover; object-position: 50% 0; border-radius: 12px; display: block; }
+@media (max-width: 760px) { .intro { grid-template-columns: 1fr; gap: 24px; } .intro img { width: 170px; height: 170px; order: -1; } }
+
+/* key numbers */
+.stats { margin-top: clamp(32px, 4.5vw, 52px); gap: 16px; }
+.stat { padding: 16px 18px; border-radius: 10px; }
+.stat span { line-height: 1.4; display: block; }
+
+.path .plink { margin-top: auto; padding-top: 6px; }
+
+/* projects */
+.pdr { gap: 10px; }
+.pdr dt { color: var(--c); letter-spacing: 0; text-transform: none; font-size: .86rem; font-weight: 700; }
+.pdr dd { color: var(--muted); }
+details.more > summary { border-radius: 8px; }
+.plist { list-style: none; margin: 20px 0 0; padding: 0; border-top: 1px solid var(--line); }
+.plist li { display: grid; grid-template-columns: 170px minmax(0, 1fr) 130px; gap: 6px 28px; padding: 18px 0; border-bottom: 1px solid var(--line); }
+.plist .field { color: var(--muted); font-size: .92rem; }
+.plist h3 { font-size: 1.02rem; } .plist p { margin-top: 4px; font-size: .94rem; color: var(--muted); }
+.plist .plink { margin: 0; text-align: right; }
+@media (max-width: 760px) { .plist li { grid-template-columns: 1fr; } .plist .plink { text-align: left; } }
+
+/* experience, education, skills: same row layout */
+.rows { border-top: 1px solid var(--line); }
+.rowi { display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 6px 28px; padding: 22px 0; border-bottom: 1px solid var(--line); }
+.rowi .k { color: var(--muted); font-size: .95rem; }
+.rowi h3 { font-size: 1.08rem; } .rowi p { margin-top: 3px; color: var(--muted); font-size: .95rem; }
+.rowi ul { margin: 10px 0 0; padding-left: 1.1em; display: grid; gap: 5px; font-size: .96rem; }
+.rowi li::marker { color: var(--teal); }
+.rows.tight .rowi { padding: 14px 0; } .rows.tight .k { font-weight: 700; color: var(--ink); } .rows.tight p { margin: 0; color: var(--ink); }
+@media (max-width: 700px) { .rowi { grid-template-columns: 1fr; } }
+details.more .when-open, details.more[open] .when-closed { display: none; }
+details.more[open] .when-open { display: inline; }
+.titles .bar { margin: 0 .35em; color: var(--dot); font-weight: 400; }
 </style>
 </head>
 <body>
@@ -640,13 +700,10 @@ body {
     <a class="logo" href="../"><span class="logo-mark">JA</span>Josephine Akosa</a>
     <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="links">Menu</button>
     <ul class="links" id="links">
-      <li><a href="../#about">About</a></li>
+      <li><a href="../#projects">Projects</a></li>
       <li><a href="../#experience">Experience</a></li>
       <li><a href="../#teaching">Teaching</a></li>
-      <li><a href="../#projects">Projects</a></li>
-      <li><a href="../#skills">Skills</a></li>
       <li><a href="../#publications">Publications</a></li>
-      <li><a class="nav-res active" href="./" aria-current="page">Resources</a></li>
       <li><a class="nav-cta" href="../#contact">Contact</a></li>
     </ul>
   </nav>
